@@ -1,0 +1,6 @@
+{
+  "name": "SIMTELE-RISK",
+  "description": "Plataforma integrada de Métodos Numéricos y seguimiento de progreso Semana 3 para análisis de riesgo operativo en transporte por cable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
